@@ -14,8 +14,6 @@ coverage/
 .stylelintcache
 
 # Dotenv configs
-.env
-.env.*
 
 # Logs
 npm-debug.log
@@ -24,7 +22,6 @@ debug
 
 # IDEs / Editors
 .devcontainer/
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
@@ -46,9 +43,6 @@ TODO
 /schema.json
 /api/uploads/
 /api/extensions/
-/tests/blackbox/uploads/
-/tests/blackbox/server-log-*
-/tests/blackbox/sequencer-data.json
 /packages/extensions-sdk/temp-extension-*/
 
 # AI
@@ -58,3 +52,4 @@ TODO
 !.claude/hooks/
 !.claude/skills/
 .devtools/
+config.bat
