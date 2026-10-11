@@ -14,8 +14,6 @@ coverage/
 .stylelintcache
 
 # Dotenv configs
-.env
-.env.*
 
 # Logs
 npm-debug.log
@@ -24,7 +22,6 @@ debug
 
 # IDEs / Editors
 .devcontainer/
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
@@ -55,3 +52,4 @@ TODO
 !.claude/hooks/
 !.claude/skills/
 .devtools/
+config.bat
